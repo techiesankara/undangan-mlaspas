@@ -29,8 +29,8 @@
 	<!-- Favicons -->
 	<!-- <link href="assets/images/favicon.png" rel="icon">
     <link href="assets/images/favicon.png" rel="apple-touch-icon"> -->
-	<link href="assets/img/logo-tsv.png" rel="icon">
-    <link href="assets/img/logo-tsv.png" rel="apple-touch-icon">
+	<link href="assets/img/thumb2.jpeg" rel="icon">
+    <link href="assets/img/thumb2.jpeg" rel="apple-touch-icon">
 	
 	<script>
 		// Get URL parameters
@@ -300,7 +300,7 @@
             		</div> -->
 					<p class="paragraph-modall" data-aos="fade-up">Kepada:</p>
 					<!-- <h2 class="modal-penerima" data-aos="fade-up">Guest</h2> -->
-					 <h2 class="modal-penerima2" data-aos="fade-up" style="margin-bottom: 10px;">Bapak/Ibu/Saudara/I</h2>
+					 <h2 class="modal-penerima" data-aos="fade-up" style="margin-bottom: 10px;">Bapak/Ibu/Saudara/I</h2>
                     <!-- <p class="paragraph-modal" data-aos="fade-up" style="margin-bottom: 12px;font-size: 17px;">(Valid for: 1 person)</p> -->
 					<button type="button" class="btn btn-default btn-modal" id="button-modal" data-aos="fade-up" data-dismiss="modal">Buka Undangan</button>
 				</div>
@@ -323,6 +323,7 @@
 				    <p>Bersama ini mohon kehadiran Bapak/Ibu/Saudara/I dalam acara Pemlaspasan nanti pada :</p>
 				    <p>Rabu, 23 Desember 2026<br>Pkl 10.00~16.00 WITA</p>
 					<p><a href="https://maps.app.goo.gl/uKWrakL1rvqXuHci6?g_st=ic">Turino Uluwatu Jl.Penaga - Pecatu</a></p>
+					<p>Suatu kebanggaan bagi kami atas berkenan Bapak/Ibu untuk hadir memberi doa restu dalam usaha kami.</p>
 				    <!-- <p id="nama-penerima">Dear Guest</p>
                     <p id="valid-for-text">Valid for: 1 person</p> -->
 				    
@@ -496,7 +497,7 @@
 $(document).ready(function() {
     const params = new URLSearchParams(window.location.search);
 
-    var namaPenerima = params.get('untuk') || '';
+    var namaPenerima = params.get('untuk') || 'Bapak/Ibu/Saudara/I';
     var validFor = params.get('validfor') || '1 person';
 
     $('.modal-penerima').text(namaPenerima);
