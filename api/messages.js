@@ -1,6 +1,6 @@
 
 // const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwCmWn78ahJHy_Z8XSGww_H57U0hcG4xZAQObSdK1OPxG9Yepx-H2sXzg_MG-5w7ixX/exec';
-const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzp6i3j-Y6cWz7Atc_ApN-581hJxIqV8FFN9EXPH1Lp_qhvlwDxmS8opz30tAMR5iGq/exec';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwsNwSPOjWP3EsUwbSJXE4P2zl3lqBSyhFkHpjPSp-F1S0MZYeuDqICnbvafb4jpd64/exec';
 
 module.exports = async (req, res) => {
     try {
